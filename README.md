@@ -1,56 +1,90 @@
-# Hi there, I'm Pradip Barvaliya
+<h1 align="center">
+  <img src="https://readme-typing-svg.herokuapp.com/?font=Righteous&size=35&center=true&vCenter=true&width=500&height=70&duration=4000&lines=Hi+There!+👋;+I'm+Pradip+Barvaliya!;" />
+</h1>
 
-## About Me
+<h3 align="center">A passionate developer from India 🇮🇳</h3>
 
-I'm a passionate developer with interests in AI, automation, and building innovative solutions. I enjoy working on projects that leverage cutting-edge technologies to solve real-world problems.
+<br/>
 
-## What I'm Working On
+<div align="center">
 
-- AI-powered agents and automation systems
-- Full-stack development projects
-- Open source contributions
+ 🔭 I'm currently working on **AI Agents & Automation Systems**
 
-## Tech Stack
+ 🌱 I'm currently learning **Advanced AI/ML, LangChain, RAG Systems**
 
-**Languages:**
-- JavaScript/TypeScript
-- Python
-- And more...
+ 💬 Ask me about **AI, Full Stack Development, Automation**
 
-**Technologies & Tools:**
-- AI/ML frameworks
-- Cloud platforms
-- Version control with Git
+ ⚡ Fun fact: **The best ideas come at 3 AM**
 
-## My Interests
+ </div>
 
-- Artificial Intelligence and Machine Learning
-- Software Engineering Best Practices
-- Product Development
-- Design Systems
-- Testing and Quality Assurance
+<div align="center">
+  <a href="mailto:barvaliyapradip5959@gmail.com">
+    <img src="https://img.shields.io/badge/Gmail-333333?style=for-the-badge&logo=gmail&logoColor=red" />
+  </a>
+  <a href="https://linkedin.com/in/pradipbarvaliya" target="_blank">
+    <img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" target="_blank" />
+  </a>
+</div>
 
-## Current Focus
+<hr/>
 
-Building and experimenting with AI agents across various domains including:
-- Engineering solutions
-- Product management
-- Design systems
-- Marketing automation
-- Testing frameworks
+<h2 align="center">⚒️ Languages-Frameworks-Tools ⚒️</h2>
+<br/>
+<div align="center">
+    <img src="https://skillicons.dev/icons?i=python,javascript,typescript,nodejs,react,vue,nextjs" />
+    <img src="https://skillicons.dev/icons?i=html,css,tailwind,bootstrap,express,fastapi,django" /><br>
+    <img src="https://skillicons.dev/icons?i=mongodb,postgres,mysql,redis,docker,kubernetes,aws" />
+    <img src="https://skillicons.dev/icons?i=git,github,vscode,postman,linux,bash,terraform" />
+</div>
 
-## Connect With Me
+<br/>
 
-Feel free to explore my repositories and reach out if you'd like to collaborate on interesting projects!
+<h2 align="center">🤖 AI/ML Stack 🤖</h2>
+<br/>
+<div align="center">
+    <img src="https://img.shields.io/badge/TensorFlow-FF6F00?style=for-the-badge&logo=tensorflow&logoColor=white" />
+    <img src="https://img.shields.io/badge/PyTorch-EE4C2C?style=for-the-badge&logo=pytorch&logoColor=white" />
+    <img src="https://img.shields.io/badge/OpenAI-412991?style=for-the-badge&logo=openai&logoColor=white" />
+    <img src="https://img.shields.io/badge/LangChain-121212?style=for-the-badge&logo=chainlink&logoColor=white" />
+    <img src="https://img.shields.io/badge/scikit--learn-F7931E?style=for-the-badge&logo=scikit-learn&logoColor=white" />
+    <img src="https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas&logoColor=white" />
+    <img src="https://img.shields.io/badge/NumPy-013243?style=for-the-badge&logo=numpy&logoColor=white" />
+    <img src="https://img.shields.io/badge/Anthropic-191919?style=for-the-badge&logo=anthropic&logoColor=white" />
+</div>
 
----
+<br/>
+<hr/>
 
-**Profile Views**
+<div align="center">
+  <h2>🐍 My Contributions 🐍</h2>
+  <br>
+  <img alt="snake eating my contributions" src="https://raw.githubusercontent.com/PradipBarvaliya/PradipBarvaliya/output/github-contribution-grid-snake.svg" />
 
-![Profile Views](https://komarev.com/ghpvc/?username=PradipBarvaliya&color=blue)
+  <br/><br/><br/>
+</div>
 
-## GitHub Stats
+<hr/>
 
-![PradipBarvaliya's GitHub stats](https://github-readme-stats.vercel.app/api?username=PradipBarvaliya&show_icons=true&theme=default)
+<h2 align="center">⚡ Stats ⚡</h2>
+<br>
+<div align=center>
+  <img width=390 src="https://github-readme-streak-stats-salesp07.vercel.app/?user=PradipBarvaliya&count_private=true&theme=react&border_radius=10" alt="streak stats"/>
+  <img width=390 src="https://github-readme-stats.vercel.app/api?username=PradipBarvaliya&count_private=true&show_icons=true&theme=react&rank_icon=github&border_radius=10" alt="readme stats" />
+  <br/>
+  <img width=325 align="center" src="https://github-readme-stats.vercel.app/api/top-langs/?username=PradipBarvaliya&hide=HTML&langs_count=8&layout=compact&theme=react&border_radius=10&size_weight=0.5&count_weight=0.5&exclude_repo=github-readme-stats" alt="top langs" />
+</div>
 
-![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=PradipBarvaliya&layout=compact)
+<br/><br/>
+
+<hr/>
+
+<h3 align="center">
+    <img src="https://readme-typing-svg.herokuapp.com/?font=Righteous&size=25&center=true&vCenter=true&width=500&height=70&duration=4000&lines=Thanks+for+visiting!+✌️;+Shoot+me+a+message+on+LinkedIn!;I'm+always+down+to+collab+:)">
+</h3>
+
+<br/>
+
+<div align="center">
+  <img src="https://komarev.com/ghpvc/?username=PradipBarvaliya&style=for-the-badge&color=blue" alt="profile views" />
+</div>
